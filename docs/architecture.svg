@@ -1,32 +1,167 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
-  <title id="t">How Her works</title>
-  <desc id="d">The browser and Gemini Live exchange audio through the eve voice channel, which passes requests to an eve agent.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="t d">
+  <title id="t">Her infrastructure architecture</title>
+  <desc id="d">The browser streams PCM16 audio and control events over WebSocket to the eve voice channel on Vercel. The voice channel coordinates a durable eve agent and connects through Vercel AI Gateway to Gemini Live, Gemini Decision 2, and DeepSeek V4.1, while the agent queries Exa web search and public HTTPS pages.</desc>
   <defs>
     <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e94b33"/><stop offset="1" stop-color="#f2604a"/>
+      <stop offset="0" stop-color="#e94b33"/>
+      <stop offset="1" stop-color="#f2604a"/>
     </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1.5L8.5 5L1 8.5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
   </defs>
-  <rect width="1200" height="520" rx="20" fill="#fffef4"/>
-  <rect x="24" y="24" width="1152" height="472" rx="4" fill="url(#red)"/>
-  <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round">
-    <circle cx="200" cy="170" r="42"/>
-    <circle cx="1000" cy="170" r="42"/>
-    <path d="M600 170C640 115 740 105 740 170S640 225 600 170S460 105 460 170S560 225 600 170Z"/>
-    <circle cx="600" cy="390" r="42"/>
+
+  <!-- Frame -->
+  <rect width="1200" height="620" rx="20" fill="#fffef4"/>
+  <rect x="24" y="24" width="1152" height="572" rx="4" fill="url(#red)"/>
+
+  <!-- Vercel / eve runtime boundary -->
+  <rect x="356" y="62" width="298" height="498" rx="16" fill="#ffffff0d" stroke="#ffffff99" stroke-width="1.75" stroke-dasharray="6 6"/>
+  <g transform="translate(372, 80)">
+    <polygon points="7,0 14,12 0,12" fill="#fff"/>
+    <text x="22" y="11" fill="#fff" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">VERCEL · EVE</text>
   </g>
-  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 12">
-    <path d="M262 170H440M760 170H938M600 304V336"/>
+
+  <!-- Vercel AI Gateway pillar -->
+  <rect x="764" y="62" width="144" height="498" rx="16" fill="#ffffff1a" stroke="#fff" stroke-width="2"/>
+  <g transform="translate(836, 88)" text-anchor="middle" fill="#fff" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <polygon points="0,-10 7,2 -7,2" fill="#fff"/>
+    <text y="24" font-size="15" font-weight="700">Vercel</text>
+    <text y="43" font-size="15" font-weight="700">AI Gateway</text>
   </g>
-  <g fill="#fff" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="600" text-anchor="middle">
-    <text x="200" y="258">Browser</text>
-    <text x="600" y="258">eve voice channel</text>
-    <text x="1000" y="258">Gemini Live</text>
-    <text x="668" y="386" text-anchor="start">eve agent</text>
-    <g font-size="20" font-weight="400">
-      <text x="200" y="288">mic and speaker</text>
-      <text x="600" y="288">connects the call</text>
-      <text x="1000" y="288">listens and speaks</text>
-      <text x="668" y="414" text-anchor="start">thinks and searches the web</text>
-    </g>
+  <line x1="782" y1="144" x2="890" y2="144" stroke="#ffffff40" stroke-width="1"/>
+  <!-- Gateway lane pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#fff" text-anchor="middle">
+    <rect x="779" y="160" width="114" height="28" rx="14" fill="#ffffff1f" stroke="#ffffff66" stroke-width="1"/>
+    <text x="836" y="178">Realtime WS</text>
+
+    <rect x="779" y="294" width="114" height="28" rx="14" fill="#ffffff1f" stroke="#ffffff66" stroke-width="1"/>
+    <text x="836" y="312">Decision API</text>
+
+    <rect x="779" y="458" width="114" height="28" rx="14" fill="#ffffff1f" stroke="#ffffff66" stroke-width="1"/>
+    <text x="836" y="476">Model API</text>
+  </g>
+  <text x="836" y="544" text-anchor="middle" fill="#ffffffcc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">OIDC · API key</text>
+
+  <!-- Left column: Browser -->
+  <rect x="52" y="112" width="196" height="226" rx="14" fill="#ffffff18" stroke="#fff" stroke-width="2"/>
+  <g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="124" y="136" width="52" height="36" rx="5"/>
+    <line x1="140" y1="180" x2="160" y2="180"/>
+    <line x1="150" y1="172" x2="150" y2="180"/>
+  </g>
+  <g fill="#fff" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle">
+    <text x="150" y="212" font-size="21" font-weight="700">Browser</text>
+    <text x="150" y="234" font-size="13.5" fill="#ffffffd9">Three.js · Web Audio</text>
+    <line x1="76" y1="252" x2="224" y2="252" stroke="#ffffff40" stroke-width="1"/>
+    <text x="150" y="275" font-size="13" fill="#fffffff0">16 kHz mic capture</text>
+    <text x="150" y="296" font-size="13" fill="#fffffff0">24 kHz playout</text>
+    <text x="150" y="317" font-size="13" fill="#fffffff0">VAD &amp; barge-in</text>
+  </g>
+
+  <!-- Left column: Web tools -->
+  <rect x="52" y="408" width="196" height="128" rx="14" fill="#ffffff12" stroke="#ffffffcc" stroke-width="1.75"/>
+  <g fill="#fff" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle">
+    <text x="150" y="446" font-size="19" font-weight="700">Web Tools</text>
+    <text x="150" y="476" font-size="13.5" fill="#fffffff0">Exa web_search</text>
+    <text x="150" y="499" font-size="13.5" fill="#fffffff0">Public HTTPS web_fetch</text>
+    <text x="150" y="520" font-size="11.5" fill="#ffffffbf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">max 12 lookups / call</text>
+  </g>
+
+  <!-- Center-left: eve voice channel -->
+  <rect x="372" y="112" width="266" height="226" rx="12" fill="#ffffff20" stroke="#fff" stroke-width="2"/>
+  <!-- Signature Her infinity ribbon -->
+  <path d="M505 158C519 138 553 135 553 158S519 178 505 158S457 135 457 158S491 178 505 158Z" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/>
+  <g fill="#fff" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle">
+    <text x="505" y="210" font-size="20" font-weight="700">eve voice channel</text>
+    <text x="505" y="233" font-size="12.5" fill="#ffffffdd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">WS /eve/v1/voice</text>
+    <line x1="396" y1="250" x2="614" y2="250" stroke="#ffffff40" stroke-width="1"/>
+    <text x="505" y="274" font-size="13" fill="#fffffff2">state reducer · timeline · fencing</text>
+    <text x="505" y="296" font-size="13" fill="#fffffff2">overlap steering · early start</text>
+    <text x="505" y="318" font-size="13" fill="#ffffffd9">origin check · rate &amp; time limits</text>
+  </g>
+
+  <!-- Center-left: eve agent -->
+  <rect x="372" y="408" width="266" height="128" rx="12" fill="#ffffff20" stroke="#fff" stroke-width="2"/>
+  <g fill="#fff" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle">
+    <text x="505" y="446" font-size="20" font-weight="700">eve agent</text>
+    <text x="505" y="471" font-size="13.5" fill="#ffffffdd">durable workflow session</text>
+    <line x1="396" y1="486" x2="614" y2="486" stroke="#ffffff40" stroke-width="1"/>
+    <text x="505" y="511" font-size="13" fill="#fffffff2">memory · reasoning · tool hooks</text>
+  </g>
+
+  <!-- Right column: Upstream models -->
+  <g fill="#fff" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle">
+    <!-- Gemini Live -->
+    <rect x="962" y="112" width="186" height="124" rx="12" fill="#ffffff18" stroke="#fff" stroke-width="2"/>
+    <text x="1055" y="152" font-size="19" font-weight="700">Gemini Live</text>
+    <text x="1055" y="177" font-size="13" fill="#ffffffe6">Duplex 1 · Live 1</text>
+    <text x="1055" y="203" font-size="12.5" fill="#ffffffcc">listens, speaks &amp;</text>
+    <text x="1055" y="220" font-size="12.5" fill="#ffffffcc">calls send()</text>
+
+    <!-- Gemini Decision 2 -->
+    <rect x="962" y="256" width="186" height="104" rx="12" fill="#ffffff14" stroke="#ffffffd9" stroke-width="1.75"/>
+    <text x="1055" y="294" font-size="17" font-weight="700">Gemini Decision 2</text>
+    <text x="1055" y="319" font-size="12.5" fill="#ffffffd9">utterance routing &amp;</text>
+    <text x="1055" y="337" font-size="12.5" fill="#ffffffd9">overlap classification</text>
+
+    <!-- DeepSeek V4.1 -->
+    <rect x="962" y="408" width="186" height="128" rx="12" fill="#ffffff18" stroke="#fff" stroke-width="2"/>
+    <text x="1055" y="449" font-size="18.5" font-weight="700">DeepSeek V4.1</text>
+    <text x="1055" y="473" font-size="13" fill="#ffffffe6">Flash 1214</text>
+    <text x="1055" y="500" font-size="12.5" fill="#ffffffcc">reasoning, citations</text>
+    <text x="1055" y="517" font-size="12.5" fill="#ffffffcc">&amp; tool calls</text>
+  </g>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round">
+    <!-- Browser <-> eve voice channel (audio stream) -->
+    <line x1="254" y1="204" x2="366" y2="204" stroke-dasharray="2 7" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <!-- eve agent <-> Web Tools -->
+    <line x1="366" y1="472" x2="254" y2="472" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <!-- eve voice channel <-> eve agent -->
+    <line x1="505" y1="344" x2="505" y2="402" marker-start="url(#arr)" marker-end="url(#arr)"/>
+
+    <!-- eve voice channel <-> AI Gateway (Realtime WS) -->
+    <line x1="644" y1="174" x2="758" y2="174" stroke-dasharray="2 7" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <!-- AI Gateway <-> Gemini Live -->
+    <line x1="914" y1="174" x2="956" y2="174" stroke-dasharray="2 7" marker-start="url(#arr)" marker-end="url(#arr)"/>
+
+    <!-- eve voice channel <-> AI Gateway (Decision API) -->
+    <line x1="644" y1="308" x2="758" y2="308" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <!-- AI Gateway <-> Gemini Decision 2 -->
+    <line x1="914" y1="308" x2="956" y2="308" marker-start="url(#arr)" marker-end="url(#arr)"/>
+
+    <!-- eve agent <-> AI Gateway (Model API) -->
+    <line x1="644" y1="472" x2="758" y2="472" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <!-- AI Gateway <-> DeepSeek V4.1 -->
+    <line x1="914" y1="472" x2="956" y2="472" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- Connector labels (centered strictly in exterior gaps, clear of dashed boundary) -->
+  <g fill="#fff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">
+    <!-- Browser <-> voice channel (gap 248..356 -> center 302) -->
+    <text x="302" y="191" font-weight="700">WSS</text>
+    <text x="302" y="223" fill="#ffffffe0">PCM16 · JSON</text>
+
+    <!-- Web tools <-> agent (gap 248..356 -> center 302) -->
+    <text x="302" y="459" font-weight="700">HTTPS</text>
+    <text x="302" y="491" fill="#ffffffe0">search · fetch</text>
+
+    <!-- voice channel <-> agent -->
+    <text x="519" y="370" text-anchor="start" font-weight="700">session</text>
+    <text x="519" y="388" text-anchor="start" fill="#ffffffe0">send · steer</text>
+
+    <!-- voice channel <-> Gateway (gap 654..764 -> center 709) -->
+    <text x="709" y="161" font-weight="700">WSS</text>
+    <text x="709" y="193" fill="#ffffffe0">audio · tool</text>
+
+    <!-- voice channel <-> Gateway (Decision) -->
+    <text x="709" y="295" font-weight="700">HTTPS</text>
+    <text x="709" y="327" fill="#ffffffe0">steering</text>
+
+    <!-- agent <-> Gateway (Model) -->
+    <text x="709" y="459" font-weight="700">HTTPS</text>
+    <text x="709" y="491" fill="#ffffffe0">turns</text>
   </g>
 </svg>

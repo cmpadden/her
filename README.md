@@ -30,7 +30,7 @@ To see the animation without a microphone or key, open `/?demo=true`.
 
 The [`eve`](https://www.npmjs.com/package/eve) package runs both the voice channel and the agent.
 
-![The browser and Gemini Live exchange audio through the eve voice channel, which passes requests to an eve agent](docs/architecture.svg)
+![The browser streams audio to the eve voice channel on Vercel, which coordinates an eve agent and connects through Vercel AI Gateway to Gemini Live, Gemini Decision 2, and DeepSeek V4.1](docs/architecture.svg)
 
 - **Browser** (`web/`) draws the desk, plays audio, and detects interruptions.
 - **eve voice channel** (`agent/channels/voice.ts`) connects the browser, Gemini, and the agent.

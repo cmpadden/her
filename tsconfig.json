@@ -11,5 +11,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["agent/**/*.ts", "web/**/*.ts", "scripts/**/*.ts", "tests/**/*.ts", "vite.config.ts"]
+  "include": ["agent/**/*.ts", "web/**/*.ts", "tests/**/*.ts", "vite.config.ts"]
 }

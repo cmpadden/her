@@ -1,6 +1,7 @@
 {
   "name": "her",
   "version": "0.0.0",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "imports": {
@@ -8,7 +9,6 @@
   },
   "scripts": {
     "build": "eve build && vite build",
-    "benchmark:agent": "node --env-file-if-exists=.env.local scripts/benchmark-agent.ts",
     "deploy": "eve deploy",
     "dev": "vite",
     "dev:agent": "eve dev",
