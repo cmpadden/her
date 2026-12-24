@@ -1,0 +1,97 @@
+{"meta":{"mode":"live","scenario":"bargein","events":96,"audioTemplate":{"type":"audio-delta","responseId":"$responseId","itemId":"$itemId","delta":"$delta","raw":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"$delta"}}],"role":"model"}}}}}}
+{"t":622,"event":{"type":"session-created","raw":{"setupComplete":{}}}}
+{"t":1425,"event":{"type":"custom","rawType":"voiceActivity","raw":{"voiceActivity":{"type":"ACTIVITY_START","audioOffset":"0.720s"}}}}
+{"t":4902,"event":{"type":"input-transcription-completed","itemId":"google-input-0","transcript":"Tell me the history of the Brooklyn Bridge in detail.","raw":{"serverContent":{"inputTranscription":{"text":"Tell me the history of the Brooklyn Bridge in detail."}}}}}
+{"t":4902,"event":{"type":"custom","rawType":"voiceActivity","raw":{"voiceActivity":{"type":"ACTIVITY_END","audioOffset":"4.040s"}}}}
+{"t":4903,"event":{"type":"function-call-arguments-delta","responseId":"google-resp-0","itemId":"google-item-0","callId":"call-1","delta":"{\"message\":\"Tell me the history of the Brooklyn Bridge in detail.\"}","raw":{"toolCall":{"functionCalls":[{"name":"send","args":{"message":"Tell me the history of the Brooklyn Bridge in detail."},"id":"call-1"}]}}}}
+{"t":4903,"event":{"type":"function-call-arguments-done","responseId":"google-resp-0","itemId":"google-item-0","callId":"call-1","name":"send","arguments":"{\"message\":\"Tell me the history of the Brooklyn Bridge in detail.\"}","raw":{"toolCall":{"functionCalls":[{"name":"send","args":{"message":"Tell me the history of the Brooklyn Bridge in detail."},"id":"call-1"}]}}}}
+{"t":4903,"event":{"type":"response-done","responseId":"google-resp-0","status":"completed","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":699,"responseTokenCount":20,"totalTokenCount":751,"promptTokensDetails":[{"modality":"TEXT","tokenCount":625},{"modality":"AUDIO","tokenCount":74}],"responseTokensDetails":[{"modality":"TEXT","tokenCount":20}],"thoughtsTokenCount":32}},"usage":{"inputTokens":699,"outputTokens":52,"inputTextTokens":625,"inputAudioTokens":74,"outputTextTokens":20}}}
+{"t":5718,"event":{"type":"audio-transcript-delta","responseId":"google-resp-0","itemId":"google-item-0","delta":"The Brooklyn Bridge ","raw":{"serverContent":{"outputTranscription":{"text":"The Brooklyn Bridge "}}}}}
+[5719,2,0,"google-resp-1","google-item-1"]
+[5729,10560,7952,"google-resp-1","google-item-1"]
+[5743,9600,7589,"google-resp-1","google-item-1"]
+[5773,11520,8513,"google-resp-1","google-item-1"]
+[5799,7680,5962,"google-resp-1","google-item-1"]
+{"t":5847,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":"opened in eighteen","raw":{"serverContent":{"outputTranscription":{"text":"opened in eighteen"}}}}}
+[5852,11520,4726,"google-resp-1","google-item-1"]
+[5854,5760,4484,"google-resp-1","google-item-1"]
+[5908,9600,2935,"google-resp-1","google-item-1"]
+[6108,5760,4177,"google-resp-1","google-item-1"]
+[6226,7680,2752,"google-resp-1","google-item-1"]
+[6389,7680,4095,"google-resp-1","google-item-1"]
+{"t":6545,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":" eighty-three after","raw":{"serverContent":{"outputTranscription":{"text":" eighty-three after"}}}}}
+[6549,13440,2494,"google-resp-1","google-item-1"]
+[6827,5760,4502,"google-resp-1","google-item-1"]
+[6946,11520,2772,"google-resp-1","google-item-1"]
+[7191,7680,2240,"google-resp-1","google-item-1"]
+[7349,9600,2886,"google-resp-1","google-item-1"]
+{"t":7544,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":" fourteen years of construction.","raw":{"serverContent":{"outputTranscription":{"text":" fourteen years of construction."}}}}}
+[7550,13440,2810,"google-resp-1","google-item-1"]
+[7828,11520,4225,"google-resp-1","google-item-1"]
+[8066,11520,2504,"google-resp-1","google-item-1"]
+[8307,7680,3194,"google-resp-1","google-item-1"]
+[8465,3840,6099,"google-resp-1","google-item-1"]
+{"t":8509,"event":{"type":"custom","rawType":"voiceActivity","raw":{"voiceActivity":{"type":"ACTIVITY_START","audioOffset":"7.520s"}}}}
+{"t":8509,"event":{"type":"speech-started","raw":{"serverContent":{"interrupted":true}}}}
+{"t":8509,"event":{"type":"audio-done","responseId":"google-resp-1","itemId":"google-item-1","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":822,"responseTokenCount":100,"totalTokenCount":922,"promptTokensDetails":[{"modality":"TEXT","tokenCount":748},{"modality":"AUDIO","tokenCount":74}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":100}]}}}}
+{"t":8513,"event":{"type":"audio-transcript-done","responseId":"google-resp-1","itemId":"google-item-1","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":822,"responseTokenCount":100,"totalTokenCount":922,"promptTokensDetails":[{"modality":"TEXT","tokenCount":748},{"modality":"AUDIO","tokenCount":74}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":100}]}}}}
+{"t":8513,"event":{"type":"response-done","responseId":"google-resp-1","status":"completed","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":822,"responseTokenCount":100,"totalTokenCount":922,"promptTokensDetails":[{"modality":"TEXT","tokenCount":748},{"modality":"AUDIO","tokenCount":74}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":100}]}},"usage":{"inputTokens":822,"outputTokens":100,"inputTextTokens":748,"inputAudioTokens":74,"outputAudioTokens":100}}}
+{"t":12573,"event":{"type":"input-transcription-completed","itemId":"google-input-1","transcript":"Actually, tell me about the Golden Gate Bridge instead.","raw":{"serverContent":{"inputTranscription":{"text":"Actually, tell me about the Golden Gate Bridge instead."}}}}}
+{"t":12573,"event":{"type":"custom","rawType":"voiceActivity","raw":{"voiceActivity":{"type":"ACTIVITY_END","audioOffset":"11.400s"}}}}
+{"t":12574,"event":{"type":"function-call-arguments-delta","responseId":"google-resp-2","itemId":"google-item-2","callId":"call-2","delta":"{\"message\":\"Actually, tell me about the Golden Gate Bridge instead.\"}","raw":{"toolCall":{"functionCalls":[{"name":"send","args":{"message":"Actually, tell me about the Golden Gate Bridge instead."},"id":"call-2"}]}}}}
+{"t":12574,"event":{"type":"function-call-arguments-done","responseId":"google-resp-2","itemId":"google-item-2","callId":"call-2","name":"send","arguments":"{\"message\":\"Actually, tell me about the Golden Gate Bridge instead.\"}","raw":{"toolCall":{"functionCalls":[{"name":"send","args":{"message":"Actually, tell me about the Golden Gate Bridge instead."},"id":"call-2"}]}}}}
+{"t":12574,"event":{"type":"response-done","responseId":"google-resp-2","status":"completed","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1057,"responseTokenCount":20,"totalTokenCount":1109,"promptTokensDetails":[{"modality":"TEXT","tokenCount":795},{"modality":"AUDIO","tokenCount":262}],"responseTokensDetails":[{"modality":"TEXT","tokenCount":20}],"thoughtsTokenCount":32}},"usage":{"inputTokens":1057,"outputTokens":52,"inputTextTokens":795,"inputAudioTokens":262,"outputTextTokens":20}}}
+{"t":13415,"event":{"type":"function-call-arguments-delta","responseId":"google-resp-3","itemId":"google-item-3","callId":"call-3","delta":"{\"message\":\"Actually, tell me about the Golden Gate Bridge instead.\"}","raw":{"toolCall":{"functionCalls":[{"name":"send","args":{"message":"Actually, tell me about the Golden Gate Bridge instead."},"id":"call-3"}]}}}}
+{"t":13415,"event":{"type":"function-call-arguments-done","responseId":"google-resp-3","itemId":"google-item-3","callId":"call-3","name":"send","arguments":"{\"message\":\"Actually, tell me about the Golden Gate Bridge instead.\"}","raw":{"toolCall":{"functionCalls":[{"name":"send","args":{"message":"Actually, tell me about the Golden Gate Bridge instead."},"id":"call-3"}]}}}}
+{"t":13427,"event":{"type":"response-done","responseId":"google-resp-3","status":"completed","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1117,"responseTokenCount":20,"totalTokenCount":1169,"promptTokensDetails":[{"modality":"TEXT","tokenCount":855},{"modality":"AUDIO","tokenCount":262}],"responseTokensDetails":[{"modality":"TEXT","tokenCount":20}],"thoughtsTokenCount":32}},"usage":{"inputTokens":1117,"outputTokens":52,"inputTextTokens":855,"inputAudioTokens":262,"outputTextTokens":20}}}
+{"t":14405,"event":{"type":"audio-transcript-delta","responseId":"google-resp-3","itemId":"google-item-3","delta":"The Golden Gate ","raw":{"serverContent":{"outputTranscription":{"text":"The Golden Gate "}}}}}
+[14405,2,0,"google-resp-4","google-item-4"]
+[14409,9600,5655,"google-resp-4","google-item-4"]
+[14440,13440,7247,"google-resp-4","google-item-4"]
+[14467,9600,5451,"google-resp-4","google-item-4"]
+[14483,3840,494,"google-resp-4","google-item-4"]
+{"t":14575,"event":{"type":"audio-transcript-delta","responseId":"google-resp-4","itemId":"google-item-4","delta":"Bridge opened in","raw":{"serverContent":{"outputTranscription":{"text":"Bridge opened in"}}}}}
+[14577,9600,6898,"google-resp-4","google-item-4"]
+[14579,7680,3000,"google-resp-4","google-item-4"]
+[14584,7680,4115,"google-resp-4","google-item-4"]
+[14690,11520,3951,"google-resp-4","google-item-4"]
+[14928,5760,3610,"google-resp-4","google-item-4"]
+[15049,5760,3439,"google-resp-4","google-item-4"]
+{"t":15166,"event":{"type":"audio-transcript-delta","responseId":"google-resp-4","itemId":"google-item-4","delta":" nineteen thirty-seven","raw":{"serverContent":{"outputTranscription":{"text":" nineteen thirty-seven"}}}}}
+[15171,19200,3611,"google-resp-4","google-item-4"]
+[15570,5760,2720,"google-resp-4","google-item-4"]
+[15690,11520,4294,"google-resp-4","google-item-4"]
+[15930,5760,5113,"google-resp-4","google-item-4"]
+[16047,5760,3237,"google-resp-4","google-item-4"]
+{"t":16165,"event":{"type":"audio-transcript-delta","responseId":"google-resp-4","itemId":"google-item-4","delta":" and connects San","raw":{"serverContent":{"outputTranscription":{"text":" and connects San"}}}}}
+[16169,7680,2365,"google-resp-4","google-item-4"]
+[16331,5760,73,"google-resp-4","google-item-4"]
+[16449,9600,3226,"google-resp-4","google-item-4"]
+[16652,5760,4091,"google-resp-4","google-item-4"]
+[16773,5760,4689,"google-resp-4","google-item-4"]
+[16889,9600,2291,"google-resp-4","google-item-4"]
+[17094,3840,4038,"google-resp-4","google-item-4"]
+{"t":17166,"event":{"type":"audio-transcript-delta","responseId":"google-resp-4","itemId":"google-item-4","delta":" Francisco to Marin","raw":{"serverContent":{"outputTranscription":{"text":" Francisco to Marin"}}}}}
+[17171,15360,3235,"google-resp-4","google-item-4"]
+[17489,11520,4071,"google-resp-4","google-item-4"]
+[17737,17280,3688,"google-resp-4","google-item-4"]
+[18087,3840,3599,"google-resp-4","google-item-4"]
+{"t":18168,"event":{"type":"audio-transcript-delta","responseId":"google-resp-4","itemId":"google-item-4","delta":" County, and it's","raw":{"serverContent":{"outputTranscription":{"text":" County, and it's"}}}}}
+[18180,21120,2929,"google-resp-4","google-item-4"]
+[18609,11520,43,"google-resp-4","google-item-4"]
+[18850,15360,4132,"google-resp-4","google-item-4"]
+{"t":19174,"event":{"type":"audio-transcript-delta","responseId":"google-resp-4","itemId":"google-item-4","delta":" famous for its international","raw":{"serverContent":{"outputTranscription":{"text":" famous for its international"}}}}}
+[19187,19200,4260,"google-resp-4","google-item-4"]
+[19574,15360,2399,"google-resp-4","google-item-4"]
+[19892,11520,4425,"google-resp-4","google-item-4"]
+[20128,11520,3924,"google-resp-4","google-item-4"]
+{"t":20370,"event":{"type":"audio-transcript-delta","responseId":"google-resp-4","itemId":"google-item-4","delta":" orange color.","raw":{"serverContent":{"outputTranscription":{"text":" orange color."}}}}}
+[20371,11520,3651,"google-resp-4","google-item-4"]
+[20610,13440,3303,"google-resp-4","google-item-4"]
+[20888,11520,3100,"google-resp-4","google-item-4"]
+[21129,11520,356,"google-resp-4","google-item-4"]
+[21368,1920,5,"google-resp-4","google-item-4"]
+{"t":22406,"event":{"type":"custom","rawType":"generationComplete","raw":{"serverContent":{"generationComplete":true}}}}
+{"t":22413,"event":{"type":"audio-done","responseId":"google-resp-4","itemId":"google-item-4","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1177,"responseTokenCount":206,"totalTokenCount":1430,"promptTokensDetails":[{"modality":"TEXT","tokenCount":915},{"modality":"AUDIO","tokenCount":262}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":206}],"thoughtsTokenCount":47}}}}
+{"t":22413,"event":{"type":"audio-transcript-done","responseId":"google-resp-4","itemId":"google-item-4","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1177,"responseTokenCount":206,"totalTokenCount":1430,"promptTokensDetails":[{"modality":"TEXT","tokenCount":915},{"modality":"AUDIO","tokenCount":262}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":206}],"thoughtsTokenCount":47}}}}
+{"t":22413,"event":{"type":"response-done","responseId":"google-resp-4","status":"completed","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1177,"responseTokenCount":206,"totalTokenCount":1430,"promptTokensDetails":[{"modality":"TEXT","tokenCount":915},{"modality":"AUDIO","tokenCount":262}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":206}],"thoughtsTokenCount":47}},"usage":{"inputTokens":1177,"outputTokens":253,"inputTextTokens":915,"inputAudioTokens":262,"outputAudioTokens":206}}}

@@ -1,0 +1,54 @@
+{"meta":{"mode":"live","scenario":"baseline","events":53,"audioTemplate":{"type":"audio-delta","responseId":"$responseId","itemId":"$itemId","delta":"$delta","raw":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"$delta"}}],"role":"model"}}}}}}
+{"t":363,"event":{"type":"session-created","raw":{"setupComplete":{}}}}
+{"t":1111,"event":{"type":"custom","rawType":"voiceActivity","raw":{"voiceActivity":{"type":"ACTIVITY_START","audioOffset":"0.680s"}}}}
+{"t":4415,"event":{"type":"input-transcription-completed","itemId":"google-input-0","transcript":"What time is my dentist appointment tomorrow?","raw":{"serverContent":{"inputTranscription":{"text":"What time is my dentist appointment tomorrow?"}}}}}
+{"t":4416,"event":{"type":"custom","rawType":"voiceActivity","raw":{"voiceActivity":{"type":"ACTIVITY_END","audioOffset":"3.840s"}}}}
+{"t":4424,"event":{"type":"function-call-arguments-delta","responseId":"google-resp-0","itemId":"google-item-0","callId":"call-1","delta":"{\"message\":\"What time is my dentist appointment tomorrow?\"}","raw":{"toolCall":{"functionCalls":[{"name":"send","args":{"message":"What time is my dentist appointment tomorrow?"},"id":"call-1"}]}}}}
+{"t":4424,"event":{"type":"function-call-arguments-done","responseId":"google-resp-0","itemId":"google-item-0","callId":"call-1","name":"send","arguments":"{\"message\":\"What time is my dentist appointment tomorrow?\"}","raw":{"toolCall":{"functionCalls":[{"name":"send","args":{"message":"What time is my dentist appointment tomorrow?"},"id":"call-1"}]}}}}
+{"t":4425,"event":{"type":"response-done","responseId":"google-resp-0","status":"completed","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":692,"responseTokenCount":17,"totalTokenCount":741,"promptTokensDetails":[{"modality":"TEXT","tokenCount":622},{"modality":"AUDIO","tokenCount":70}],"responseTokensDetails":[{"modality":"TEXT","tokenCount":17}],"thoughtsTokenCount":32}},"usage":{"inputTokens":692,"outputTokens":49,"inputTextTokens":622,"inputAudioTokens":70,"outputTextTokens":17}}}
+{"t":5220,"event":{"type":"audio-transcript-delta","responseId":"google-resp-0","itemId":"google-item-0","delta":"Your dentist appointment ","raw":{"serverContent":{"outputTranscription":{"text":"Your dentist appointment "}}}}}
+[5221,2,0,"google-resp-1","google-item-1"]
+[5223,7680,6328,"google-resp-1","google-item-1"]
+[5224,5760,5854,"google-resp-1","google-item-1"]
+[5227,5760,5056,"google-resp-1","google-item-1"]
+[5233,7680,6110,"google-resp-1","google-item-1"]
+[5249,13440,3548,"google-resp-1","google-item-1"]
+[5262,1920,6546,"google-resp-1","google-item-1"]
+{"t":5324,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":"is tomorrow","raw":{"serverContent":{"outputTranscription":{"text":"is tomorrow"}}}}}
+[5329,5760,4082,"google-resp-1","google-item-1"]
+[5332,9600,4659,"google-resp-1","google-item-1"]
+[5417,11520,3572,"google-resp-1","google-item-1"]
+[5654,7680,6655,"google-resp-1","google-item-1"]
+[5815,5760,6401,"google-resp-1","google-item-1"]
+[5933,5760,6118,"google-resp-1","google-item-1"]
+[6052,1920,2883,"google-resp-1","google-item-1"]
+{"t":6090,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":" at nine forty in the","raw":{"serverContent":{"outputTranscription":{"text":" at nine forty in the"}}}}}
+[6094,5760,3909,"google-resp-1","google-item-1"]
+[6215,7680,3496,"google-resp-1","google-item-1"]
+[6371,5760,4116,"google-resp-1","google-item-1"]
+[6493,7680,4339,"google-resp-1","google-item-1"]
+[6655,5760,4632,"google-resp-1","google-item-1"]
+[6773,5760,3222,"google-resp-1","google-item-1"]
+[6895,5760,4031,"google-resp-1","google-item-1"]
+[7013,3840,3158,"google-resp-1","google-item-1"]
+{"t":7092,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":" morning with Doctor","raw":{"serverContent":{"outputTranscription":{"text":" morning with Doctor"}}}}}
+[7093,5760,4116,"google-resp-1","google-item-1"]
+[7216,9600,3149,"google-resp-1","google-item-1"]
+[7416,7680,2641,"google-resp-1","google-item-1"]
+[7574,5760,1610,"google-resp-1","google-item-1"]
+[7696,7680,3845,"google-resp-1","google-item-1"]
+[7859,7680,4361,"google-resp-1","google-item-1"]
+[8012,3840,5084,"google-resp-1","google-item-1"]
+{"t":8091,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":" Alvarez on Pine","raw":{"serverContent":{"outputTranscription":{"text":" Alvarez on Pine"}}}}}
+[8096,5760,2632,"google-resp-1","google-item-1"]
+[8215,13440,2817,"google-resp-1","google-item-1"]
+[8494,5760,3405,"google-resp-1","google-item-1"]
+[8615,5760,1808,"google-resp-1","google-item-1"]
+[8745,21120,2411,"google-resp-1","google-item-1"]
+{"t":9179,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":" Street.","raw":{"serverContent":{"outputTranscription":{"text":" Street."}}}}}
+[9181,11520,405,"google-resp-1","google-item-1"]
+[9414,5760,25,"google-resp-1","google-item-1"]
+{"t":10531,"event":{"type":"custom","rawType":"generationComplete","raw":{"serverContent":{"generationComplete":true}}}}
+{"t":10536,"event":{"type":"audio-done","responseId":"google-resp-1","itemId":"google-item-1","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":743,"responseTokenCount":136,"totalTokenCount":879,"promptTokensDetails":[{"modality":"TEXT","tokenCount":673},{"modality":"AUDIO","tokenCount":70}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":136}]}}}}
+{"t":10536,"event":{"type":"audio-transcript-done","responseId":"google-resp-1","itemId":"google-item-1","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":743,"responseTokenCount":136,"totalTokenCount":879,"promptTokensDetails":[{"modality":"TEXT","tokenCount":673},{"modality":"AUDIO","tokenCount":70}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":136}]}}}}
+{"t":10536,"event":{"type":"response-done","responseId":"google-resp-1","status":"completed","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":743,"responseTokenCount":136,"totalTokenCount":879,"promptTokensDetails":[{"modality":"TEXT","tokenCount":673},{"modality":"AUDIO","tokenCount":70}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":136}]}},"usage":{"inputTokens":743,"outputTokens":136,"inputTextTokens":673,"inputAudioTokens":70,"outputAudioTokens":136}}}

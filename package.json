@@ -1,0 +1,37 @@
+{
+  "name": "her",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#*": "./agent/*"
+  },
+  "scripts": {
+    "build": "eve build && vite build",
+    "benchmark:agent": "node --env-file-if-exists=.env.local scripts/benchmark-agent.ts",
+    "deploy": "eve deploy",
+    "dev": "vite",
+    "dev:agent": "eve dev",
+    "start": "vite preview",
+    "test": "node --test tests/*.test.ts",
+    "test:browser": "node tests/browser.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "ai": "^7.1.4",
+    "eve": "^1.27.0",
+    "three": "^0.187.0",
+    "ws": "^8.23.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.x",
+    "@types/ws": "^8.18.2",
+    "playwright": "^1.66.0",
+    "typescript": "7.0.2",
+    "vite": "^8.4.4"
+  },
+  "engines": {
+    "node": "26.x"
+  }
+}

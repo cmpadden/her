@@ -1,0 +1,72 @@
+{"meta":{"mode":"live","scenario":"backchannel","events":71,"audioTemplate":{"type":"audio-delta","responseId":"$responseId","itemId":"$itemId","delta":"$delta","raw":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"$delta"}}],"role":"model"}}}}}}
+{"t":554,"event":{"type":"session-created","raw":{"setupComplete":{}}}}
+{"t":1356,"event":{"type":"custom","rawType":"voiceActivity","raw":{"voiceActivity":{"type":"ACTIVITY_START","audioOffset":"0.720s"}}}}
+{"t":4816,"event":{"type":"input-transcription-completed","itemId":"google-input-0","transcript":"Tell me the history of the Brooklyn Bridge in detail.","raw":{"serverContent":{"inputTranscription":{"text":"Tell me the history of the Brooklyn Bridge in detail."}}}}}
+{"t":4817,"event":{"type":"custom","rawType":"voiceActivity","raw":{"voiceActivity":{"type":"ACTIVITY_END","audioOffset":"4.040s"}}}}
+{"t":4819,"event":{"type":"function-call-arguments-delta","responseId":"google-resp-0","itemId":"google-item-0","callId":"call-1","delta":"{\"message\":\"Tell me the history of the Brooklyn Bridge in detail.\"}","raw":{"toolCall":{"functionCalls":[{"name":"send","args":{"message":"Tell me the history of the Brooklyn Bridge in detail."},"id":"call-1"}]}}}}
+{"t":4820,"event":{"type":"function-call-arguments-done","responseId":"google-resp-0","itemId":"google-item-0","callId":"call-1","name":"send","arguments":"{\"message\":\"Tell me the history of the Brooklyn Bridge in detail.\"}","raw":{"toolCall":{"functionCalls":[{"name":"send","args":{"message":"Tell me the history of the Brooklyn Bridge in detail."},"id":"call-1"}]}}}}
+{"t":4821,"event":{"type":"response-done","responseId":"google-resp-0","status":"completed","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":699,"responseTokenCount":20,"totalTokenCount":751,"promptTokensDetails":[{"modality":"TEXT","tokenCount":625},{"modality":"AUDIO","tokenCount":74}],"responseTokensDetails":[{"modality":"TEXT","tokenCount":20}],"thoughtsTokenCount":32}},"usage":{"inputTokens":699,"outputTokens":52,"inputTextTokens":625,"inputAudioTokens":74,"outputTextTokens":20}}}
+{"t":5811,"event":{"type":"audio-transcript-delta","responseId":"google-resp-0","itemId":"google-item-0","delta":"The Brooklyn Bridge ","raw":{"serverContent":{"outputTranscription":{"text":"The Brooklyn Bridge "}}}}}
+[5815,2,0,"google-resp-1","google-item-1"]
+[5822,14400,7268,"google-resp-1","google-item-1"]
+[5853,13440,7656,"google-resp-1","google-item-1"]
+[5883,11520,6134,"google-resp-1","google-item-1"]
+{"t":5935,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":"opened in eighteen","raw":{"serverContent":{"outputTranscription":{"text":"opened in eighteen"}}}}}
+[5938,13440,3914,"google-resp-1","google-item-1"]
+[5943,11520,4739,"google-resp-1","google-item-1"]
+[6161,11520,4419,"google-resp-1","google-item-1"]
+[6396,11520,2775,"google-resp-1","google-item-1"]
+{"t":6633,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":" eighty-three","raw":{"serverContent":{"outputTranscription":{"text":" eighty-three"}}}}}
+[6636,5760,4083,"google-resp-1","google-item-1"]
+[6755,5760,3902,"google-resp-1","google-item-1"]
+[6876,7680,3178,"google-resp-1","google-item-1"]
+[7037,11520,3067,"google-resp-1","google-item-1"]
+[7277,11520,1294,"google-resp-1","google-item-1"]
+[7514,5760,6941,"google-resp-1","google-item-1"]
+{"t":7632,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":" after fourteen","raw":{"serverContent":{"outputTranscription":{"text":" after fourteen"}}}}}
+[7636,5760,2626,"google-resp-1","google-item-1"]
+[7754,5760,2745,"google-resp-1","google-item-1"]
+[7878,5760,2197,"google-resp-1","google-item-1"]
+[7998,11520,3199,"google-resp-1","google-item-1"]
+[8236,9600,4285,"google-resp-1","google-item-1"]
+[8438,9600,4135,"google-resp-1","google-item-1"]
+{"t":8529,"event":{"type":"custom","rawType":"voiceActivity","raw":{"voiceActivity":{"type":"ACTIVITY_START","audioOffset":"7.600s"}}}}
+{"t":8529,"event":{"type":"speech-started","raw":{"serverContent":{"interrupted":true}}}}
+{"t":8533,"event":{"type":"audio-done","responseId":"google-resp-1","itemId":"google-item-1","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":822,"responseTokenCount":100,"totalTokenCount":922,"promptTokensDetails":[{"modality":"TEXT","tokenCount":748},{"modality":"AUDIO","tokenCount":74}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":100}]}}}}
+{"t":8533,"event":{"type":"audio-transcript-done","responseId":"google-resp-1","itemId":"google-item-1","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":822,"responseTokenCount":100,"totalTokenCount":922,"promptTokensDetails":[{"modality":"TEXT","tokenCount":748},{"modality":"AUDIO","tokenCount":74}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":100}]}}}}
+{"t":8533,"event":{"type":"response-done","responseId":"google-resp-1","status":"completed","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":822,"responseTokenCount":100,"totalTokenCount":922,"promptTokensDetails":[{"modality":"TEXT","tokenCount":748},{"modality":"AUDIO","tokenCount":74}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":100}]}},"usage":{"inputTokens":822,"outputTokens":100,"inputTextTokens":748,"inputAudioTokens":74,"outputAudioTokens":100}}}
+{"t":9949,"event":{"type":"input-transcription-completed","itemId":"google-input-1","transcript":"m m m","raw":{"serverContent":{"inputTranscription":{"text":"m m m"}}}}}
+{"t":9950,"event":{"type":"custom","rawType":"voiceActivity","raw":{"voiceActivity":{"type":"ACTIVITY_END","audioOffset":"8.960s"}}}}
+{"t":10360,"event":{"type":"audio-transcript-delta","responseId":"google-resp-1","itemId":"google-item-1","delta":"I've shared the ","raw":{"serverContent":{"outputTranscription":{"text":"I've shared the "}}}}}
+[10360,2,0,"google-resp-2","google-item-2"]
+[10362,7200,6442,"google-resp-2","google-item-2"]
+[10370,7680,5924,"google-resp-2","google-item-2"]
+[10373,7680,6369,"google-resp-2","google-item-2"]
+[10641,11520,6957,"google-resp-2","google-item-2"]
+[10656,5760,4885,"google-resp-2","google-item-2"]
+[10678,1920,3358,"google-resp-2","google-item-2"]
+{"t":10739,"event":{"type":"audio-transcript-delta","responseId":"google-resp-2","itemId":"google-item-2","delta":"main details, but","raw":{"serverContent":{"outputTranscription":{"text":"main details, but"}}}}}
+[10743,19200,3334,"google-resp-2","google-item-2"]
+[10750,11520,5561,"google-resp-2","google-item-2"]
+[10870,11520,4992,"google-resp-2","google-item-2"]
+[11108,5760,5032,"google-resp-2","google-item-2"]
+{"t":11227,"event":{"type":"audio-transcript-delta","responseId":"google-resp-2","itemId":"google-item-2","delta":" let me know if you'd","raw":{"serverContent":{"outputTranscription":{"text":" let me know if you'd"}}}}}
+[11231,15360,5671,"google-resp-2","google-item-2"]
+[11552,11520,4073,"google-resp-2","google-item-2"]
+[11795,11520,2760,"google-resp-2","google-item-2"]
+[12029,9600,4084,"google-resp-2","google-item-2"]
+{"t":12227,"event":{"type":"audio-transcript-delta","responseId":"google-resp-2","itemId":"google-item-2","delta":" like to dive into any","raw":{"serverContent":{"outputTranscription":{"text":" like to dive into any"}}}}}
+[12230,19200,3322,"google-resp-2","google-item-2"]
+[12631,17280,3422,"google-resp-2","google-item-2"]
+[12991,11520,3457,"google-resp-2","google-item-2"]
+{"t":13230,"event":{"type":"audio-transcript-delta","responseId":"google-resp-2","itemId":"google-item-2","delta":" specific part of","raw":{"serverContent":{"outputTranscription":{"text":" specific part of"}}}}}
+[13232,11520,2223,"google-resp-2","google-item-2"]
+[13482,17280,2463,"google-resp-2","google-item-2"]
+[13842,11520,2543,"google-resp-2","google-item-2"]
+[14069,11520,2199,"google-resp-2","google-item-2"]
+{"t":14400,"event":{"type":"audio-transcript-delta","responseId":"google-resp-2","itemId":"google-item-2","delta":" its history.","raw":{"serverContent":{"outputTranscription":{"text":" its history."}}}}}
+[14404,11520,22,"google-resp-2","google-item-2"]
+{"t":15547,"event":{"type":"custom","rawType":"generationComplete","raw":{"serverContent":{"generationComplete":true}}}}
+{"t":15555,"event":{"type":"audio-done","responseId":"google-resp-2","itemId":"google-item-2","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1006,"responseTokenCount":133,"totalTokenCount":1327,"promptTokensDetails":[{"modality":"TEXT","tokenCount":832},{"modality":"AUDIO","tokenCount":174}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":133}],"thoughtsTokenCount":188}}}}
+{"t":15556,"event":{"type":"audio-transcript-done","responseId":"google-resp-2","itemId":"google-item-2","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1006,"responseTokenCount":133,"totalTokenCount":1327,"promptTokensDetails":[{"modality":"TEXT","tokenCount":832},{"modality":"AUDIO","tokenCount":174}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":133}],"thoughtsTokenCount":188}}}}
+{"t":15556,"event":{"type":"response-done","responseId":"google-resp-2","status":"completed","raw":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1006,"responseTokenCount":133,"totalTokenCount":1327,"promptTokensDetails":[{"modality":"TEXT","tokenCount":832},{"modality":"AUDIO","tokenCount":174}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":133}],"thoughtsTokenCount":188}},"usage":{"inputTokens":1006,"outputTokens":321,"inputTextTokens":832,"inputAudioTokens":174,"outputAudioTokens":133}}}

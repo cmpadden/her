@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Her</title>
+    <meta name="description" content="A voice assistant that lives on a desk. Click the monitor and start talking." />
+    <meta property="og:title" content="Her" />
+    <meta property="og:description" content="A voice assistant that lives on a desk. Click the monitor and start talking." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/her-og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A white ribbon looping across a red screen" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/her-og.jpg" />
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+      }
+      #call {
+        position: fixed;
+        inset: 0;
+        z-index: 1;
+        background: transparent;
+        border: 0;
+        cursor: pointer;
+        clip-path: inset(100%);
+      }
+      #call:focus-visible {
+        background: #fff2;
+      }
+      #enable-hint {
+        position: fixed;
+        z-index: 2;
+        transform: translate(-50%, -50%);
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border-radius: 50%;
+        border: 1px solid #c75238a6;
+        background: #ff886514;
+        box-shadow: 0 0 0 5px #f477521a, 0 0 16px #ffb69942;
+        cursor: pointer;
+      }
+      #enable-hint span {
+        position: absolute;
+        top: 50%;
+        right: calc(100% + 60px);
+        transform: translateY(-50%);
+        white-space: nowrap;
+      }
+      #enable-hint span,
+      #notice {
+        color: #fff9ea;
+        font: 13px/1.4 system-ui, sans-serif;
+        padding: 7px 13px;
+        border: 1px solid #fff5dc42;
+        border-radius: 18px;
+        background: #321f19aa;
+      }
+      #notice {
+        position: fixed;
+        z-index: 3;
+        top: max(20px, env(safe-area-inset-top));
+        right: max(20px, env(safe-area-inset-right));
+        box-sizing: border-box;
+        max-width: min(340px, calc(100vw - 40px));
+        overflow-wrap: anywhere;
+        pointer-events: none;
+      }
+      #notice:empty { display: none; }
+      #enable-hint span::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 100%;
+        width: 60px;
+        height: 1px;
+        background: #fff5dc99;
+      }
+      #enable-hint.below {
+        width: 30px;
+        height: 30px;
+      }
+      #enable-hint.below span {
+        top: calc(100% + 34px);
+        right: 50%;
+        transform: translateX(50%);
+      }
+      #enable-hint.below span::after {
+        left: 50%;
+        top: -34px;
+        width: 1px;
+        height: 34px;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        #enable-hint { animation: reveal 700ms ease-out; }
+        #notice { animation: fade 8s ease-in-out; }
+        @keyframes reveal { from { opacity: 0; } }
+        @keyframes fade {
+          0%, 100% { opacity: 0; }
+          4%, 94% { opacity: 1; }
+        }
+      }
+      #status {
+        position: absolute;
+        clip-path: inset(100%);
+      }
+      canvas {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="call" aria-label="Start voice conversation"></button>
+    <button id="enable-hint" hidden><span>Click to talk</span></button>
+    <span id="status" role="status"></span>
+    <div id="notice" role="alert"></div>
+    <script type="module" src="/web/her/main.js"></script>
+  </body>
+</html>
